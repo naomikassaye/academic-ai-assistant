@@ -1,0 +1,14 @@
+# Python
+backend/venv/
+backend/.venv/
+backend/__pycache__/
+backend/storage/
+backend/data/*.pdf
+
+# Node
+frontend/node_modules/
+frontend/build/
+.DS_Store
+
+# Environment
+.env
